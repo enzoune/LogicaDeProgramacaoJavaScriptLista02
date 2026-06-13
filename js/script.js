@@ -1,0 +1,1 @@
+document.getElementById("apresentacao").innerText = "Esta página reúne resoluções práticas dos desafios de lógica da Lista de Exercícios 02. Desenvolvido em JavaScript, o projeto resolve problemas matemáticos de figuras geométricas de 2 dimensões."
